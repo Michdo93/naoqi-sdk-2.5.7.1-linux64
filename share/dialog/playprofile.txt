@@ -1,0 +1,2 @@
+
+/home/opennao/work/master/apps/dialog-data/build-release-2.5_linux64_all/test/../sdk/bin/test_playProfile
